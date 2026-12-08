@@ -1,5 +1,4 @@
-# pwm-led
-PRÁCTICA 1 - INTRODUCCIÓN ARDUINO
+# PRÁCTICA 1 - INTRODUCCIÓN ARDUINO
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas
@@ -15,7 +14,7 @@ A continuación, se conectó un extremo del cable negro al ground de la placa, y
 ![Figura 1](https://github.com/urjc-docencia-sensores-actuadores/p1-introduccion-arduino-manuelma14/blob/main/Figura1.png)
 
 Una vez quedó el circuito montado, se escribió el programa para que cumpliese el objetivo de la práctica. Se usó dos bucles de tipo for para que fuesen incrementando o disminuyendo de uno en uno el valor de la intensidad, con un delay entre cada salto de 25 ms. Este código se encuentra dentro de la función ‘void loop’, por lo que se repetirá el proceso de encendido-apagado de manera infinita. El código creado es el siguiente mostrado a continuación:
-```
+``` c++
 const int ledPin = 9; // se define el número del pin
 void setup() {
   pinMode(ledPin, OUTPUT); // se define el pin como output (salida)
