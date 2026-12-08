@@ -1,4 +1,4 @@
-# Práctica 9: Servo
+# PRÁCTICA 9: SERVO
 
 ## AUTORES
 Manuel Martínez Arranz, Claudia Morales Rojas.

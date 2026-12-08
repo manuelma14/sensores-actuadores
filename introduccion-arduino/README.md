@@ -1,4 +1,4 @@
-# PRÁCTICA 1 - INTRODUCCIÓN ARDUINO
+# PRÁCTICA 1: INTRODUCCIÓN ARDUINO
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

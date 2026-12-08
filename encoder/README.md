@@ -1,4 +1,4 @@
-# Práctica 4: Construcción de un encoder usando un sensor óptico
+# PRÁCTICA 4: CONSTRUCCIÓN DE UN ENCODER USANDO UN SENSOR ÓPTICO
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

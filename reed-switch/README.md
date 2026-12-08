@@ -1,4 +1,4 @@
-# Práctica 6: reed-switch
+# PRÁCTICA 6: REED SWITCH
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

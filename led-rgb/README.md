@@ -1,4 +1,4 @@
-# Práctica 2: Introducción a la electrónica con el LED RGB
+# PRÁCTICA 2: INTRODUCCIÓN A LA ELECTRÓNICA CON EL LED RGB
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

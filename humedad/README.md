@@ -1,4 +1,4 @@
-# Práctica 7: Humedad
+# PRÁCTICA 7: HUMEDAD
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

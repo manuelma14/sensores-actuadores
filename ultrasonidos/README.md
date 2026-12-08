@@ -1,4 +1,4 @@
-# Práctica 5: Ultrasonidos
+# PRÁCTICA 5: ULTRASONIDOS
 
 ## AUTORES:
 Manuel Martínez Arranz, Claudia Morales Rojas

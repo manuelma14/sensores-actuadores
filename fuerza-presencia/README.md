@@ -1,4 +1,4 @@
-# Práctica 8: Fuerza y presencia
+# PRÁCTICA 8: FUERZA Y PRESENCIA
 
 ## AUTORES
 Manuel Martínez Arranz, Claudia Morales Rojas.
