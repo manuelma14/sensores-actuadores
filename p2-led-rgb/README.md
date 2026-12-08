@@ -22,7 +22,7 @@ El punto uno del primer apartado consistía en crear un código que gestionara e
 Posteriormente, se crearon funciones, una de encendido, que pone el pin correspondiente a un color en estado LOW, y una de apagado que lo pone en HIGH. En la función loop() se irá haciendo llamamiento a estás funciones con el pin como argumento (para saber que color debe encenderse), con un delay entre cada una de medio segundo, para que se vayan encendiendo y apagando cada color indefinidamente (primero rojo, luego verde, y luego azul y comienza de nuevo). 
 El código creado es el siguiente mostrado a continuación:
 
-```
+``` c++
 const int redPin = 9;
 const int greenPin = 10;
 const int bluePin = 11;
@@ -70,7 +70,7 @@ void loop() {
 El punto dos del primer apartado consistía en crear un código que gestionara el encendido y apagado de los 3 LEDs y además de otros 4 colores.
 Para ello se hizo un código exactamente igual que el anterior, solo que encendiendo varios LED a la vez para que se creen distintos colores. El código creado es el siguiente mostrado a continuación:
 
-```
+``` c++
 const int redPin = 9;
 const int greenPin = 10;
 const int bluePin = 11;
@@ -162,7 +162,7 @@ Además, se añadió una funcionalidad extra que permite regular la intensidad d
 
 Por último, se incluyó una opción para apagar todos los LEDs simultáneamente. El programa se mantiene en ejecución continua, mostrando nuevamente el menú tras cada interacción, al tratarse de una función loop. El código creado es el siguiente mostrado a continuación:
 
-```
+``` c++
 const int redPin = 9;
 const int greenPin = 10;
 const int bluePin = 11;
